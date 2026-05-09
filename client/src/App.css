@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import 'tailwindcss';
+
+/* ── TailwindCSS v4: Register project color palette as theme tokens ── */
+@theme {
+    --color-primary: #16a34a;
+    --color-primary-hover: #15803d;
+    --color-primary-light: #dcfce7;
+    --color-primary-dark: #166534;
+    --color-secondary: #15803d;
+    --color-bg: #f0fdf4;
+    --color-accent: #facc15;
+    --color-accent-hover: #eab308;
+    --color-text-main: #14532d;
+
+    /* Font family */
+    --font-sans: 'Inter', 'Noto Sans', 'Roboto', ui-sans-serif, system-ui, sans-serif;
+}
